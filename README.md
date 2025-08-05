@@ -1,0 +1,2 @@
+# LoasSeguro
+Aplicativo LoasSeguro
